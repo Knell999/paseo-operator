@@ -1,0 +1,9 @@
+{
+  "id": "operator",
+  "media": [],
+  "requirements": {
+    "paseo": "0.18.2"
+  },
+  "name": "오퍼레이터",
+  "description": "Paseo의 모든 에이전트를 관제하고, 사용자가 승인한 동작만 실행하는 중앙 오퍼레이터"
+}
